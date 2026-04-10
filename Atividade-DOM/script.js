@@ -22,3 +22,10 @@ var destaque = document.getElementsByClassName("destaque");
 for( let i = 0; i < destaque.length; i++){
     destaque[i].textContent = "Texto alterado";
 }
+
+var ul = document.querySelector("ul");
+for (let i = 1; i<=5; i++){
+var li = document.createElement("li");
+    li.textContent = i;
+    ul.appendChild(li);
+}
